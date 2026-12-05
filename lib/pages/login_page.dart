@@ -1,7 +1,7 @@
 // Import thư viện Dart hỗ trợ Timer và xử lý bất đồng bộ.
 import 'dart:async';
 // Import các widget và công cụ giao diện Material của Flutter.
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 
 // Điểm bắt đầu khi ứng dụng Flutter được chạy.
